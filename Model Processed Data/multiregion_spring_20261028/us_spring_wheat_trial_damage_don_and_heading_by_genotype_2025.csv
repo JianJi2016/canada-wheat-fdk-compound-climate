@@ -1,0 +1,191 @@
+﻿site,site_name,year,entry,cultivar,wheat_habit,indicator,damage_pct,don_ppm,heading_reported,heading_unit,pdf_page,measurement_basis,quality_flag
+SP,St. Paul,2025,1,Glenn,spring,VSK,32.5,4.5,178.0,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,2,ND2710,spring,VSK,17.5,2.6,179.5,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,3,Rollag,spring,VSK,16.0,2.9,179.5,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,4,Roblin,spring,VSK,77.5,4.6,178.0,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,5,Wheaton,spring,VSK,82.5,6.8,182.5,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,6,Norm,spring,VSK,42.5,4.7,184.0,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,7,MN21007-3,spring,VSK,9.0,2.1,182.5,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,8,MN21061-1,spring,VSK,21.0,2.7,179.5,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,9,MN21107-1,spring,VSK,11.0,3.9,179.5,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,10,MN21155-3,spring,VSK,20.0,3.2,181.0,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,11,MN21320-1,spring,VSK,10.0,2.6,182.5,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,12,MN21416-1,spring,VSK,13.5,4.8,184.0,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,13,MN21466-2,spring,VSK,6.0,1.5,181.0,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,14,MN21482-1,spring,VSK,16.0,2.0,181.0,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,15,NDHRS18-0069-B069,spring,VSK,15.0,3.5,184.0,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,16,NDHRS18-0069-C025,spring,VSK,15.0,4.2,179.5,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,17,NDHRS18-0180-F066,spring,VSK,17.0,4.3,182.5,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,18,NDHRS18-0261-C088,spring,VSK,16.0,4.1,181.0,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,19,NDHRS19-0082-C16,spring,VSK,20.0,4.0,179.5,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,20,NDHRS19-6036-C40,spring,VSK,16.0,5.3,181.0,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,21,NDHRS20-0003-C40,spring,VSK,25.0,5.1,179.5,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,22,NDHRS20-0358-C108,spring,VSK,32.5,4.4,181.0,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,23,SD5095,spring,VSK,13.5,2.4,184.0,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,24,SD5105,spring,VSK,21.0,3.8,184.0,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,25,SD5131,spring,VSK,17.0,3.6,181.0,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,26,SD5168,spring,VSK,25.0,5.6,181.0,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,27,SD5251,spring,VSK,12.5,3.2,179.5,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,28,SD5256,spring,VSK,30.0,2.2,179.5,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,29,SD5261,spring,VSK,20.0,2.7,178.0,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,30,SD5265,spring,VSK,22.5,4.2,179.5,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,31,MT22345,spring,VSK,30.0,6.7,181.0,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,32,MT23067,spring,VSK,25.0,3.3,181.0,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,33,MT23184,spring,VSK,30.0,6.1,179.5,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,34,MT23190,spring,VSK,57.5,5.1,181.0,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,35,MT23204,spring,VSK,37.5,3.3,184.0,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,36,MT23206,spring,VSK,30.0,4.2,181.0,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,37,MT23297,spring,VSK,30.0,8.7,181.0,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+SP,St. Paul,2025,38,MT23385,spring,VSK,20.0,7.9,182.5,Julian day,8,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+CR,Crookston,2025,1,Glenn,spring,VSK,13.5,24.4,188.5,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,2,ND2710,spring,VSK,12.5,20.3,189.5,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,3,Rollag,spring,VSK,11.0,12.0,189.5,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,4,Roblin,spring,VSK,22.5,15.0,188.5,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,5,Wheaton,spring,VSK,35.0,36.1,192.0,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,6,Norm,spring,VSK,22.5,26.9,191.0,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,7,MN21007-3,spring,VSK,8.0,14.5,194.5,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,8,MN21061-1,spring,VSK,10.0,30.2,192.0,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,9,MN21107-1,spring,VSK,9.0,15.2,191.0,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,10,MN21155-3,spring,VSK,7.0,18.5,191.0,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,11,MN21320-1,spring,VSK,6.0,11.1,193.0,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,12,MN21416-1,spring,VSK,10.0,22.0,194.0,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,13,MN21466-2,spring,VSK,10.0,15.1,189.0,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,14,MN21482-1,spring,VSK,9.0,8.8,188.5,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,15,NDHRS18-0069-B069,spring,VSK,12.0,15.0,191.0,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,16,NDHRS18-0069-C025,spring,VSK,10.0,17.3,190.5,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,17,NDHRS18-0180-F066,spring,VSK,15.0,28.1,191.0,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,18,NDHRS18-0261-C088,spring,VSK,12.5,16.6,189.0,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,19,NDHRS19-0082-C16,spring,VSK,10.0,22.4,189.5,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,20,NDHRS19-6036-C40,spring,VSK,12.0,19.1,190.0,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,21,NDHRS20-0003-C40,spring,VSK,21.0,16.8,189.0,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,22,NDHRS20-0358-C108,spring,VSK,11.0,12.3,188.5,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,23,SD5095,spring,VSK,13.5,21.5,192.5,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,24,SD5105,spring,VSK,10.0,26.2,192.5,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,25,SD5131,spring,VSK,13.5,14.3,191.0,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,26,SD5168,spring,VSK,9.0,16.8,191.5,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,27,SD5251,spring,VSK,9.0,12.0,189.0,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,28,SD5256,spring,VSK,7.0,7.9,188.5,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,29,SD5261,spring,VSK,8.0,9.5,187.5,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,30,SD5265,spring,VSK,11.0,17.5,191.5,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,31,MT22345,spring,VSK,20.0,34.9,191.0,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,32,MT23067,spring,VSK,12.5,18.2,188.5,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,33,MT23184,spring,VSK,17.0,13.8,188.0,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,34,MT23190,spring,VSK,22.5,18.7,189.5,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,35,MT23204,spring,VSK,13.5,18.6,191.5,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,36,MT23206,spring,VSK,17.5,25.5,189.5,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,37,MT23297,spring,VSK,13.5,14.8,193.0,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+CR,Crookston,2025,38,MT23385,spring,VSK,13.5,26.7,192.5,Julian day,9,not fully specified in report; do not assume mass percent,cleaning may have removed shrivelled diseased kernels
+BR,Brookings,2025,1,Glenn,spring,VSK,21.7,,31.7,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,2,ND2710,spring,VSK,30.0,,32.7,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,3,Rollag,spring,VSK,26.7,,31.3,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,4,Roblin,spring,VSK,70.0,,30.3,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,5,Wheaton,spring,VSK,81.7,,34.3,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,6,Norm,spring,VSK,50.0,,33.3,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,7,MN21007-3,spring,VSK,10.7,,38.0,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,8,MN21061-1,spring,VSK,23.3,,35.7,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,9,MN21107-1,spring,VSK,16.7,,33.7,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,10,MN21155-3,spring,VSK,21.7,,33.3,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,11,MN21320-1,spring,VSK,18.3,,37.3,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,12,MN21416-1,spring,VSK,14.0,,37.3,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,13,MN21466-2,spring,VSK,11.3,,30.7,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,14,MN21482-1,spring,VSK,36.7,,31.7,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,15,NDHRS18-0069-B069,spring,VSK,21.7,,34.7,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,16,NDHRS18-0069-C025,spring,VSK,16.7,,32.7,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,17,NDHRS18-0180-F066,spring,VSK,30.0,,34.3,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,18,NDHRS18-0261-C088,spring,VSK,26.7,,33.7,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,19,NDHRS19-0082-C16,spring,VSK,21.7,,32.3,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,20,NDHRS19-6036-C40,spring,VSK,23.3,,31.7,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,21,NDHRS20-0003-C40,spring,VSK,31.7,,32.0,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,22,NDHRS20-0358-C108,spring,VSK,28.3,,30.7,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,23,SD5095,spring,VSK,20.0,,34.0,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,24,SD5105,spring,VSK,25.0,,33.7,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,25,SD5131,spring,VSK,21.7,,35.3,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,26,SD5168,spring,VSK,18.3,,34.7,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,27,SD5251,spring,VSK,18.3,,31.0,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,28,SD5256,spring,VSK,21.7,,32.3,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,29,SD5261,spring,VSK,12.3,,30.7,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,30,SD5265,spring,VSK,17.3,,34.3,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,31,MT22345,spring,VSK,31.7,,32.7,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,32,MT23067,spring,VSK,28.3,,31.7,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,33,MT23184,spring,VSK,30.0,,32.0,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,34,MT23190,spring,VSK,61.7,,32.7,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,35,MT23204,spring,VSK,33.3,,34.7,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,36,MT23206,spring,VSK,43.3,,34.3,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,37,MT23297,spring,VSK,26.7,,36.3,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+BR,Brookings,2025,38,MT23385,spring,VSK,25.0,,34.3,days from June 1,10,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,1,Glenn,spring,FDK,9.5,5.4,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,2,ND2710,spring,FDK,13.3,9.9,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,3,Rollag,spring,FDK,10.4,7.0,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,4,Roblin,spring,FDK,25.8,9.2,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,5,Wheaton,spring,FDK,17.9,10.1,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,6,Norm,spring,FDK,22.1,13.8,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,7,MN21007-3,spring,FDK,5.0,11.7,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,8,MN21061-1,spring,FDK,9.0,7.1,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,9,MN21107-1,spring,FDK,5.6,7.1,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,10,MN21155-3,spring,FDK,9.7,7.7,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,11,MN21320-1,spring,FDK,8.0,6.1,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,12,MN21416-1,spring,FDK,13.2,13.7,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,13,MN21466-2,spring,FDK,3.3,5.4,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,14,MN21482-1,spring,FDK,7.6,4.7,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,15,NDHRS18-0069-B069,spring,FDK,11.8,11.0,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,16,NDHRS18-0069-C025,spring,FDK,4.8,5.3,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,17,NDHRS18-0180-F066,spring,FDK,9.5,8.7,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,18,NDHRS18-0261-C088,spring,FDK,11.3,8.8,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,19,NDHRS19-0082-C16,spring,FDK,12.9,12.5,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,20,NDHRS19-6036-C40,spring,FDK,9.1,6.8,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,21,NDHRS20-0003-C40,spring,FDK,36.9,6.0,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,22,NDHRS20-0358-C108,spring,FDK,13.5,4.7,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,23,SD5095,spring,FDK,16.0,10.3,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,24,SD5105,spring,FDK,12.7,7.7,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,25,SD5131,spring,FDK,12.3,8.0,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,26,SD5168,spring,FDK,9.1,9.9,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,27,SD5251,spring,FDK,5.8,5.1,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,28,SD5256,spring,FDK,5.2,3.8,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,29,SD5261,spring,FDK,5.2,4.9,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,30,SD5265,spring,FDK,5.1,5.9,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,31,MT22345,spring,FDK,32.2,9.6,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,32,MT23067,spring,FDK,6.2,3.3,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,33,MT23184,spring,FDK,15.4,8.9,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,34,MT23190,spring,FDK,19.9,8.6,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,35,MT23204,spring,FDK,15.5,10.6,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,36,MT23206,spring,FDK,19.2,6.0,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,37,MT23297,spring,FDK,9.7,9.0,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+PR,Prosper,2025,38,MT23385,spring,FDK,11.6,6.8,,,11,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,1,Glenn,spring,FDK,7.5,7.9,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,2,ND2710,spring,FDK,10.2,6.4,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,3,Rollag,spring,FDK,10.0,6.1,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,4,Roblin,spring,FDK,24.2,12.5,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,5,Wheaton,spring,FDK,14.3,14.0,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,6,Norm,spring,FDK,15.8,19.1,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,7,MN21007-3,spring,FDK,1.8,5.2,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,8,MN21061-1,spring,FDK,5.5,4.1,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,9,MN21107-1,spring,FDK,5.4,6.3,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,10,MN21155-3,spring,FDK,5.8,7.0,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,11,MN21320-1,spring,FDK,7.1,8.6,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,12,MN21416-1,spring,FDK,4.2,4.9,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,13,MN21466-2,spring,FDK,4.5,6.8,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,14,MN21482-1,spring,FDK,6.3,5.1,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,15,NDHRS18-0069-B069,spring,FDK,7.8,8.0,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,16,NDHRS18-0069-C025,spring,FDK,3.1,4.1,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,17,NDHRS18-0180-F066,spring,FDK,5.5,9.1,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,18,NDHRS18-0261-C088,spring,FDK,10.2,8.4,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,19,NDHRS19-0082-C16,spring,FDK,3.6,7.8,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,20,NDHRS19-6036-C40,spring,FDK,6.6,6.2,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,21,NDHRS20-0003-C40,spring,FDK,23.1,6.8,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,22,NDHRS20-0358-C108,spring,FDK,9.5,6.8,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,23,SD5095,spring,FDK,10.1,7.3,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,24,SD5105,spring,FDK,14.4,7.3,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,25,SD5131,spring,FDK,7.2,6.6,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,26,SD5168,spring,FDK,7.2,6.8,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,27,SD5251,spring,FDK,4.6,7.0,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,28,SD5256,spring,FDK,4.1,3.7,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,29,SD5261,spring,FDK,3.2,4.7,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,30,SD5265,spring,FDK,3.8,4.7,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,31,MT22345,spring,FDK,13.0,16.1,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,32,MT23067,spring,FDK,9.9,8.7,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,33,MT23184,spring,FDK,14.2,8.5,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,34,MT23190,spring,FDK,13.8,7.0,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,35,MT23204,spring,FDK,16.0,11.2,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,36,MT23206,spring,FDK,10.8,9.4,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,37,MT23297,spring,FDK,10.1,10.3,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey
+FA,Fargo,2025,38,MT23385,spring,FDK,10.9,7.5,,,12,not fully specified in report; do not assume mass percent,inoculated nursery; not natural regional survey

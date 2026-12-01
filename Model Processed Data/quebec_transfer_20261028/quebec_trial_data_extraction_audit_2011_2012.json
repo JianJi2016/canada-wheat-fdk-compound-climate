@@ -1,0 +1,17 @@
+{
+  "marginal_rows": 56,
+  "weather_rows": 228,
+  "sites": 4,
+  "years": [
+    2011,
+    2012
+  ],
+  "direct_validation_ready": false,
+  "reasons": [
+    "FDK uses kernel count rather than mass",
+    "treatment marginal means are overlapping, not individual samples",
+    "no district submitted-sample denominators",
+    "weather is partial-season without daily extremes",
+    "cultivar-specific anthesis dates not extracted"
+  ]
+}

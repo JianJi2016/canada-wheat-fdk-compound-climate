@@ -1,0 +1,6 @@
+﻿site,site_name,year,n_genotypes,damage_mean,damage_min,damage_max,latitude,longitude,coordinate_basis,direct_natural_risk_validation
+SP,St. Paul,2025,38,25.07894736842105,6.0,82.5,44.94441,-93.09327,town representative coordinate from Open-Meteo geocoding; not 2025 plot,False
+CR,Crookston,2025,38,13.171052631578947,6.0,35.0,47.77414,-96.60812,town representative coordinate from Open-Meteo geocoding; not 2025 plot,False
+BR,Brookings,2025,38,28.092105263157894,10.7,81.7,44.31136,-96.79839,town representative coordinate from Open-Meteo geocoding; not 2025 plot,False
+PR,Prosper,2025,38,12.40263157894737,3.3,36.9,47.002244,-97.110811,Prosper nearby research-site proxy; not verified 2025 plot,False
+FA,Fargo,2025,38,9.086842105263159,1.8,24.2,46.87719,-96.7898,town representative coordinate from Open-Meteo geocoding; not 2025 plot,False

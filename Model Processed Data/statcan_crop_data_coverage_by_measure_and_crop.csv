@@ -1,0 +1,105 @@
+﻿province,crop,measure,unit,rows,geographies,first_year,last_year,missing_values,nonmissing_values,missing_pct
+AB,"Wheat, all",Average yield (bushels per acre),Bushels per acre,279,9,1995,2025,0,279,0.0
+AB,"Wheat, all",Average yield (kilograms per hectare),Kilograms per hectare,279,9,1995,2025,0,279,0.0
+AB,"Wheat, all",Harvested area (acres),Acres,279,9,1995,2025,0,279,0.0
+AB,"Wheat, all",Harvested area (hectares),Hectares,279,9,1995,2025,0,279,0.0
+AB,"Wheat, all",Production (bushels),Bushels,279,9,1995,2025,0,279,0.0
+AB,"Wheat, all",Production (metric tonnes),Metric tonnes,279,9,1995,2025,0,279,0.0
+AB,"Wheat, all",Seeded area (acres),Acres,279,9,1995,2025,0,279,0.0
+AB,"Wheat, all",Seeded area (hectares),Hectares,279,9,1995,2025,0,279,0.0
+AB,"Wheat, durum",Average yield (bushels per acre),Bushels per acre,279,9,1995,2025,93,186,0.3333333333333333
+AB,"Wheat, durum",Average yield (kilograms per hectare),Kilograms per hectare,279,9,1995,2025,93,186,0.3333333333333333
+AB,"Wheat, durum",Harvested area (acres),Acres,279,9,1995,2025,93,186,0.3333333333333333
+AB,"Wheat, durum",Harvested area (hectares),Hectares,279,9,1995,2025,93,186,0.3333333333333333
+AB,"Wheat, durum",Production (bushels),Bushels,279,9,1995,2025,93,186,0.3333333333333333
+AB,"Wheat, durum",Production (metric tonnes),Metric tonnes,279,9,1995,2025,93,186,0.3333333333333333
+AB,"Wheat, durum",Seeded area (acres),Acres,279,9,1995,2025,93,186,0.3333333333333333
+AB,"Wheat, durum",Seeded area (hectares),Hectares,279,9,1995,2025,93,186,0.3333333333333333
+AB,"Wheat, spring",Average yield (bushels per acre),Bushels per acre,279,9,1995,2025,5,274,0.017921146953405017
+AB,"Wheat, spring",Average yield (kilograms per hectare),Kilograms per hectare,279,9,1995,2025,5,274,0.017921146953405017
+AB,"Wheat, spring",Harvested area (acres),Acres,279,9,1995,2025,5,274,0.017921146953405017
+AB,"Wheat, spring",Harvested area (hectares),Hectares,279,9,1995,2025,5,274,0.017921146953405017
+AB,"Wheat, spring",Production (bushels),Bushels,279,9,1995,2025,5,274,0.017921146953405017
+AB,"Wheat, spring",Production (metric tonnes),Metric tonnes,279,9,1995,2025,5,274,0.017921146953405017
+AB,"Wheat, spring",Seeded area (acres),Acres,279,9,1995,2025,5,274,0.017921146953405017
+AB,"Wheat, spring",Seeded area (hectares),Hectares,279,9,1995,2025,5,274,0.017921146953405017
+AB,"Wheat, winter remaining",Average yield (bushels per acre),Bushels per acre,279,9,1995,2025,110,169,0.3942652329749104
+AB,"Wheat, winter remaining",Average yield (kilograms per hectare),Kilograms per hectare,279,9,1995,2025,110,169,0.3942652329749104
+AB,"Wheat, winter remaining",Harvested area (acres),Acres,279,9,1995,2025,102,177,0.3655913978494624
+AB,"Wheat, winter remaining",Harvested area (hectares),Hectares,279,9,1995,2025,102,177,0.3655913978494624
+AB,"Wheat, winter remaining",Production (bushels),Bushels,279,9,1995,2025,102,177,0.3655913978494624
+AB,"Wheat, winter remaining",Production (metric tonnes),Metric tonnes,279,9,1995,2025,102,177,0.3655913978494624
+AB,"Wheat, winter remaining",Seeded area (acres),Acres,279,9,1995,2025,99,180,0.3548387096774194
+AB,"Wheat, winter remaining",Seeded area (hectares),Hectares,279,9,1995,2025,99,180,0.3548387096774194
+MB,"Wheat, all",Average yield (bushels per acre),Bushels per acre,403,13,1995,2025,0,403,0.0
+MB,"Wheat, all",Average yield (kilograms per hectare),Kilograms per hectare,403,13,1995,2025,0,403,0.0
+MB,"Wheat, all",Harvested area (acres),Acres,403,13,1995,2025,0,403,0.0
+MB,"Wheat, all",Harvested area (hectares),Hectares,403,13,1995,2025,0,403,0.0
+MB,"Wheat, all",Production (bushels),Bushels,403,13,1995,2025,0,403,0.0
+MB,"Wheat, all",Production (metric tonnes),Metric tonnes,403,13,1995,2025,0,403,0.0
+MB,"Wheat, all",Seeded area (acres),Acres,403,13,1995,2025,0,403,0.0
+MB,"Wheat, all",Seeded area (hectares),Hectares,403,13,1995,2025,0,403,0.0
+MB,"Wheat, durum",Average yield (bushels per acre),Bushels per acre,402,13,1995,2025,299,103,0.7437810945273632
+MB,"Wheat, durum",Average yield (kilograms per hectare),Kilograms per hectare,402,13,1995,2025,299,103,0.7437810945273632
+MB,"Wheat, durum",Harvested area (acres),Acres,403,13,1995,2025,276,127,0.684863523573201
+MB,"Wheat, durum",Harvested area (hectares),Hectares,403,13,1995,2025,276,127,0.684863523573201
+MB,"Wheat, durum",Production (bushels),Bushels,403,13,1995,2025,276,127,0.684863523573201
+MB,"Wheat, durum",Production (metric tonnes),Metric tonnes,403,13,1995,2025,276,127,0.684863523573201
+MB,"Wheat, durum",Seeded area (acres),Acres,403,13,1995,2025,276,127,0.684863523573201
+MB,"Wheat, durum",Seeded area (hectares),Hectares,403,13,1995,2025,276,127,0.684863523573201
+MB,"Wheat, spring",Average yield (bushels per acre),Bushels per acre,403,13,1995,2025,49,354,0.12158808933002481
+MB,"Wheat, spring",Average yield (kilograms per hectare),Kilograms per hectare,403,13,1995,2025,49,354,0.12158808933002481
+MB,"Wheat, spring",Harvested area (acres),Acres,403,13,1995,2025,49,354,0.12158808933002481
+MB,"Wheat, spring",Harvested area (hectares),Hectares,403,13,1995,2025,49,354,0.12158808933002481
+MB,"Wheat, spring",Production (bushels),Bushels,403,13,1995,2025,49,354,0.12158808933002481
+MB,"Wheat, spring",Production (metric tonnes),Metric tonnes,403,13,1995,2025,49,354,0.12158808933002481
+MB,"Wheat, spring",Seeded area (acres),Acres,403,13,1995,2025,49,354,0.12158808933002481
+MB,"Wheat, spring",Seeded area (hectares),Hectares,403,13,1995,2025,49,354,0.12158808933002481
+MB,"Wheat, winter remaining",Average yield (bushels per acre),Bushels per acre,403,13,1995,2025,174,229,0.4317617866004963
+MB,"Wheat, winter remaining",Average yield (kilograms per hectare),Kilograms per hectare,403,13,1995,2025,176,227,0.43672456575682383
+MB,"Wheat, winter remaining",Harvested area (acres),Acres,403,13,1995,2025,159,244,0.3945409429280397
+MB,"Wheat, winter remaining",Harvested area (hectares),Hectares,403,13,1995,2025,158,245,0.3920595533498759
+MB,"Wheat, winter remaining",Production (bushels),Bushels,403,13,1995,2025,160,243,0.3970223325062035
+MB,"Wheat, winter remaining",Production (metric tonnes),Metric tonnes,403,13,1995,2025,160,243,0.3970223325062035
+MB,"Wheat, winter remaining",Seeded area (acres),Acres,403,13,1995,2025,157,246,0.38957816377171217
+MB,"Wheat, winter remaining",Seeded area (hectares),Hectares,403,13,1995,2025,157,246,0.38957816377171217
+SK,"Wheat, all",Average yield (bushels per acre),Bushels per acre,709,38,1995,2025,85,624,0.11988716502115655
+SK,"Wheat, all",Average yield (kilograms per hectare),Kilograms per hectare,709,38,1995,2025,85,624,0.11988716502115655
+SK,"Wheat, all",Average yield (pounds per acre),Pounds per acre,102,17,2012,2017,102,0,1.0
+SK,"Wheat, all",Harvested area (acres),Acres,709,38,1995,2025,85,624,0.11988716502115655
+SK,"Wheat, all",Harvested area (hectares),Hectares,709,38,1995,2025,85,624,0.11988716502115655
+SK,"Wheat, all",Production (bushels),Bushels,709,38,1995,2025,85,624,0.11988716502115655
+SK,"Wheat, all",Production (metric tonnes),Metric tonnes,709,38,1995,2025,85,624,0.11988716502115655
+SK,"Wheat, all",Production (pounds),Pounds,102,17,2012,2017,102,0,1.0
+SK,"Wheat, all",Seeded area (acres),Acres,709,38,1995,2025,85,624,0.11988716502115655
+SK,"Wheat, all",Seeded area (hectares),Hectares,709,38,1995,2025,85,624,0.11988716502115655
+SK,"Wheat, durum",Average yield (bushels per acre),Bushels per acre,709,38,1995,2025,247,462,0.34837799717912554
+SK,"Wheat, durum",Average yield (kilograms per hectare),Kilograms per hectare,709,38,1995,2025,247,462,0.34837799717912554
+SK,"Wheat, durum",Average yield (pounds per acre),Pounds per acre,102,17,2012,2017,102,0,1.0
+SK,"Wheat, durum",Harvested area (acres),Acres,709,38,1995,2025,241,468,0.33991537376586745
+SK,"Wheat, durum",Harvested area (hectares),Hectares,709,38,1995,2025,241,468,0.33991537376586745
+SK,"Wheat, durum",Production (bushels),Bushels,709,38,1995,2025,241,468,0.33991537376586745
+SK,"Wheat, durum",Production (metric tonnes),Metric tonnes,709,38,1995,2025,241,468,0.33991537376586745
+SK,"Wheat, durum",Production (pounds),Pounds,102,17,2012,2017,102,0,1.0
+SK,"Wheat, durum",Seeded area (acres),Acres,709,38,1995,2025,241,468,0.33991537376586745
+SK,"Wheat, durum",Seeded area (hectares),Hectares,709,38,1995,2025,241,468,0.33991537376586745
+SK,"Wheat, spring",Average yield (bushels per acre),Bushels per acre,709,38,1995,2025,111,598,0.15655853314527504
+SK,"Wheat, spring",Average yield (kilograms per hectare),Kilograms per hectare,709,38,1995,2025,111,598,0.15655853314527504
+SK,"Wheat, spring",Average yield (pounds per acre),Pounds per acre,102,17,2012,2017,102,0,1.0
+SK,"Wheat, spring",Harvested area (acres),Acres,709,38,1995,2025,111,598,0.15655853314527504
+SK,"Wheat, spring",Harvested area (hectares),Hectares,709,38,1995,2025,111,598,0.15655853314527504
+SK,"Wheat, spring",Production (bushels),Bushels,709,38,1995,2025,111,598,0.15655853314527504
+SK,"Wheat, spring",Production (metric tonnes),Metric tonnes,709,38,1995,2025,111,598,0.15655853314527504
+SK,"Wheat, spring",Production (pounds),Pounds,102,17,2012,2017,102,0,1.0
+SK,"Wheat, spring",Seeded area (acres),Acres,709,38,1995,2025,110,599,0.15514809590973203
+SK,"Wheat, spring",Seeded area (hectares),Hectares,709,38,1995,2025,110,599,0.15514809590973203
+SK,"Wheat, winter remaining",Average yield (bushels per acre),Bushels per acre,709,38,1995,2025,301,408,0.4245416078984485
+SK,"Wheat, winter remaining",Average yield (kilograms per hectare),Kilograms per hectare,709,38,1995,2025,301,408,0.4245416078984485
+SK,"Wheat, winter remaining",Average yield (pounds per acre),Pounds per acre,102,17,2012,2017,102,0,1.0
+SK,"Wheat, winter remaining",Harvested area (acres),Acres,710,38,1995,2025,270,440,0.38028169014084506
+SK,"Wheat, winter remaining",Harvested area (hectares),Hectares,710,38,1995,2025,270,440,0.38028169014084506
+SK,"Wheat, winter remaining",Production (bushels),Bushels,709,38,1995,2025,269,440,0.37940761636107195
+SK,"Wheat, winter remaining",Production (metric tonnes),Metric tonnes,709,38,1995,2025,269,440,0.37940761636107195
+SK,"Wheat, winter remaining",Production (pounds),Pounds,102,17,2012,2017,102,0,1.0
+SK,"Wheat, winter remaining",Seeded area (acres),Acres,709,38,1995,2025,266,443,0.3751763046544429
+SK,"Wheat, winter remaining",Seeded area (hectares),Hectares,709,38,1995,2025,266,443,0.3751763046544429

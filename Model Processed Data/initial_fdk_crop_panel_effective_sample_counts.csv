@@ -1,0 +1,9 @@
+﻿wheat_class,province,fdk_district_year_rows,fdk_complete_rows,panel_complete_n_ge_1,panel_complete_n_ge_10,panel_complete_n_ge_30,fdk_samples_in_panel_n_ge_1,actual_compound_event_district_years,actual_compound_event_status
+CWAD,AB,217,127,101,88,65,8244,,not computable until weather + phenology exposure table is joined
+CWAD,MB,372,89,44,17,6,603,,not computable until weather + phenology exposure table is joined
+CWAD,SK,620,558,419,343,236,31395,,not computable until weather + phenology exposure table is joined
+CWRS,AB,217,217,207,207,198,49678,,not computable until weather + phenology exposure table is joined
+CWRS,MB,372,341,300,292,264,32030,,not computable until weather + phenology exposure table is joined
+CWRS,SK,620,615,583,568,516,78967,,not computable until weather + phenology exposure table is joined
+CWAD,ALL,1209,774,564,448,307,40242,,not computable until weather + phenology exposure table is joined
+CWRS,ALL,1209,1173,1090,1067,978,160675,,not computable until weather + phenology exposure table is joined

@@ -1,0 +1,59 @@
+{
+  "created_at": "2026-10-01 11:45:21",
+  "fdk": {
+    "rows_all_levels": 2604,
+    "district_year_rows": 2418,
+    "districts": 39,
+    "years": [
+      1995,
+      2025
+    ],
+    "classes": [
+      "CWAD",
+      "CWRS"
+    ],
+    "observed_district_years": 1948,
+    "missing_district_years": 470,
+    "total_inspected_samples": 216200,
+    "district_years_n_lt_10": 268,
+    "district_years_n_lt_30": 549
+  },
+  "statcan": {
+    "filtered_rows": 45328,
+    "years": [
+      1995,
+      2025
+    ],
+    "geographies": 60,
+    "small_area_geographies": 57,
+    "crops": [
+      "Wheat, all",
+      "Wheat, durum",
+      "Wheat, spring",
+      "Wheat, winter remaining"
+    ],
+    "measures": [
+      "Average yield (bushels per acre)",
+      "Average yield (kilograms per hectare)",
+      "Average yield (pounds per acre)",
+      "Harvested area (acres)",
+      "Harvested area (hectares)",
+      "Production (bushels)",
+      "Production (metric tonnes)",
+      "Production (pounds)",
+      "Seeded area (acres)",
+      "Seeded area (hectares)"
+    ],
+    "units": [
+      "Acres",
+      "Bushels",
+      "Bushels per acre",
+      "Hectares",
+      "Kilograms per hectare",
+      "Metric tonnes",
+      "Pounds",
+      "Pounds per acre"
+    ],
+    "missing_values": 12091
+  }
+}

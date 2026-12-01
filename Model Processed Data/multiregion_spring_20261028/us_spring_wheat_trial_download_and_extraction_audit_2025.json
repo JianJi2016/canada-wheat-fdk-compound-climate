@@ -1,0 +1,164 @@
+{
+  "status": "passed",
+  "genotype_site_rows": 190,
+  "independent_weather_site_years": 5,
+  "weather_days": 1825,
+  "sources": [
+    {
+      "file": "data\\raw\\multiregion_spring_20261028\\power_SP_2025.json",
+      "sha256": "913ed2141f14e858dd6426ffd24a70044e2d1cd255a78896c41d0156de86a9ab",
+      "days": 365,
+      "requested_latitude": 44.94441,
+      "requested_longitude": -93.09327,
+      "returned_geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.093,
+          44.944,
+          273.48
+        ]
+      },
+      "header": {
+        "title": "NASA/POWER Source Native Resolution Daily Data",
+        "api": {
+          "version": "v2.10.1",
+          "name": "POWER Daily API"
+        },
+        "sources": [
+          "MERRA2",
+          "POWER"
+        ],
+        "fill_value": -999.0,
+        "time_standard": "LST",
+        "start": "20250101",
+        "end": "20251231"
+      }
+    },
+    {
+      "file": "data\\raw\\multiregion_spring_20261028\\power_CR_2025.json",
+      "sha256": "ef1e900e7e378293d58ac672af7010ce2fb5ccc8122863a052eec0a1c0387cba",
+      "days": 365,
+      "requested_latitude": 47.77414,
+      "requested_longitude": -96.60812,
+      "returned_geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.608,
+          47.774,
+          272.95
+        ]
+      },
+      "header": {
+        "title": "NASA/POWER Source Native Resolution Daily Data",
+        "api": {
+          "version": "v2.10.1",
+          "name": "POWER Daily API"
+        },
+        "sources": [
+          "MERRA2",
+          "POWER"
+        ],
+        "fill_value": -999.0,
+        "time_standard": "LST",
+        "start": "20250101",
+        "end": "20251231"
+      }
+    },
+    {
+      "file": "data\\raw\\multiregion_spring_20261028\\power_BR_2025.json",
+      "sha256": "a6986ba23f159a7accd3f1dcc43ad0403914b36cef8d168f33f43f8bb4586989",
+      "days": 365,
+      "requested_latitude": 44.31136,
+      "requested_longitude": -96.79839,
+      "returned_geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.798,
+          44.311,
+          523.47
+        ]
+      },
+      "header": {
+        "title": "NASA/POWER Source Native Resolution Daily Data",
+        "api": {
+          "version": "v2.10.1",
+          "name": "POWER Daily API"
+        },
+        "sources": [
+          "MERRA2",
+          "POWER"
+        ],
+        "fill_value": -999.0,
+        "time_standard": "LST",
+        "start": "20250101",
+        "end": "20251231"
+      }
+    },
+    {
+      "file": "data\\raw\\multiregion_spring_20261028\\power_PR_2025.json",
+      "sha256": "116533269019e5b2e82ebe694d9d293263e7590b35a036712cf20ff30ffaa403",
+      "days": 365,
+      "requested_latitude": 47.002244,
+      "requested_longitude": -97.110811,
+      "returned_geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.111,
+          47.002,
+          282.59
+        ]
+      },
+      "header": {
+        "title": "NASA/POWER Source Native Resolution Daily Data",
+        "api": {
+          "version": "v2.10.1",
+          "name": "POWER Daily API"
+        },
+        "sources": [
+          "MERRA2",
+          "POWER"
+        ],
+        "fill_value": -999.0,
+        "time_standard": "LST",
+        "start": "20250101",
+        "end": "20251231"
+      }
+    },
+    {
+      "file": "data\\raw\\multiregion_spring_20261028\\power_FA_2025.json",
+      "sha256": "802920d80982e858380aaad28960e1cabf74ae0534b23d0aa9d8e5dd41bfa618",
+      "days": 365,
+      "requested_latitude": 46.87719,
+      "requested_longitude": -96.7898,
+      "returned_geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.79,
+          46.877,
+          282.59
+        ]
+      },
+      "header": {
+        "title": "NASA/POWER Source Native Resolution Daily Data",
+        "api": {
+          "version": "v2.10.1",
+          "name": "POWER Daily API"
+        },
+        "sources": [
+          "MERRA2",
+          "POWER"
+        ],
+        "fill_value": -999.0,
+        "time_standard": "LST",
+        "start": "20250101",
+        "end": "20251231"
+      }
+    },
+    {
+      "file": "data\\raw\\multiregion_spring_20261028\\US_2025_URSN.pdf",
+      "url": "https://scabusa.org/pdfs_dbupload/2025_URSN_Report.pdf",
+      "sha256": "8c39d16e7ebaa4804b12af11bc5d8ed368d450ebf0308d95c72102bd3f098767",
+      "pages": 21
+    }
+  ]
+}

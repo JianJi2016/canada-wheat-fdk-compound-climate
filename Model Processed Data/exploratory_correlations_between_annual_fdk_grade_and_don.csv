@@ -1,0 +1,5 @@
+wheat_class,comparison,spearman_rho,p_value,years,interpretation
+CWAD,FDK incidence vs class_relevant_lower_grade_share_pct,0.7,0.1881204043741873,5,Exploratory annual ecological alignment only; n=5 and observations are not sample-paired.
+CWAD,FDK incidence vs don_above_1ppm_sample_share_pct,0.7,0.1881204043741873,5,Exploratory annual ecological alignment only; n=5 and observations are not sample-paired.
+CWRS,FDK incidence vs class_relevant_lower_grade_share_pct,-0.3,0.623837664781073,5,Exploratory annual ecological alignment only; n=5 and observations are not sample-paired.
+CWRS,FDK incidence vs don_above_1ppm_sample_share_pct,0.9999999999999999,1.4042654220543608e-24,5,Exploratory annual ecological alignment only; n=5 and observations are not sample-paired.

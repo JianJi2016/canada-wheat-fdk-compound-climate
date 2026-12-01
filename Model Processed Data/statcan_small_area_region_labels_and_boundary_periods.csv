@@ -1,0 +1,58 @@
+﻿province,sadr_code,boundary_definition,geography,dguid,first_year,last_year,year_count,crops,rows
+AB,10,published_sadr_label,Small Area Data Region 10 - Alberta,,1995,2025,31,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",496
+AB,20,published_sadr_label,Small Area Data Region 20 - Alberta,,1995,2025,31,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",496
+AB,30,published_sadr_label,Small Area Data Region 30 - Alberta,,1995,2025,31,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",496
+AB,40,published_sadr_label,Small Area Data Region 40 - Alberta,,1995,2025,31,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",496
+AB,41,published_sadr_label,Small Area Data Region 41 - Alberta,,1995,2025,31,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",496
+AB,50,published_sadr_label,Small Area Data Region 50 - Alberta,,1995,2025,31,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",496
+AB,60,published_sadr_label,Small Area Data Region 60 - Alberta,,1995,2025,31,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",496
+AB,70,published_sadr_label,Small Area Data Region 70 - Alberta,,1995,2025,31,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",496
+MB,1,published_sadr_label,Small Area Data Region 1 - Manitoba,,1995,2025,31,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",496
+MB,10,published_sadr_label,Small Area Data Region 10 - Manitoba,,1995,2025,31,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",496
+MB,11,published_sadr_label,Small Area Data Region 11 - Manitoba,,1995,2025,31,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",496
+MB,12,published_sadr_label,Small Area Data Region 12 - Manitoba,,1995,2025,31,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",496
+MB,2,published_sadr_label,Small Area Data Region 2 - Manitoba,,1995,2025,31,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",496
+MB,3,published_sadr_label,Small Area Data Region 3 - Manitoba,,1995,2025,31,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",496
+MB,4,published_sadr_label,Small Area Data Region 4 - Manitoba,,1995,2025,31,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",496
+MB,5,published_sadr_label,Small Area Data Region 5 - Manitoba,,1995,2025,31,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",496
+MB,6,published_sadr_label,Small Area Data Region 6 - Manitoba,,1995,2025,31,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",496
+MB,7,published_sadr_label,Small Area Data Region 7 - Manitoba,,1995,2025,31,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",496
+MB,8,published_sadr_label,Small Area Data Region 8 - Manitoba,,1995,2025,31,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",495
+MB,9,published_sadr_label,Small Area Data Region 9 - Manitoba,,1995,2025,31,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",496
+SK,1,2016_census_correspondence,Small Area Data Region 1 - Saskatchewan (corresponds to Census Division 1 from 2016 Census of Agriculture),,2012,2025,14,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",224
+SK,1,published_sadr_label,Small Area Data Region 1 - Saskatchewan,,1995,2016,22,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",352
+SK,10,2016_census_correspondence,Small Area Data Region 10 - Saskatchewan (corresponds to Census Division 10 from 2016 Census of Agriculture),,2012,2025,14,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",224
+SK,10,published_sadr_label,Small Area Data Region 10 - Saskatchewan,,1995,2016,22,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",352
+SK,11,2016_census_correspondence,Small Area Data Region 11 - Saskatchewan (corresponds to Census Division 11 from 2016 Census of Agriculture),,2012,2025,14,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",224
+SK,11,published_sadr_label,Small Area Data Region 11 - Saskatchewan,,1995,2016,22,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",352
+SK,12,2016_census_correspondence,Small Area Data Region 12 - Saskatchewan (corresponds to Census Division 12 from 2016 Census of Agriculture),,2012,2025,14,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",224
+SK,12,published_sadr_label,Small Area Data Region 12 - Saskatchewan,,1995,2016,22,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",352
+SK,13,2016_census_correspondence,Small Area Data Region 13 - Saskatchewan (corresponds to Census Division 13 from 2016 Census of Agriculture),,2012,2025,14,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",224
+SK,13,published_sadr_label,Small Area Data Region 13 - Saskatchewan,,1995,2016,22,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",352
+SK,14,2016_census_correspondence,Small Area Data Region 14 - Saskatchewan (corresponds to Census Division 14 from 2016 Census of Agriculture),,2012,2025,14,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",224
+SK,14,published_sadr_label,Small Area Data Region 14 - Saskatchewan,,1995,2016,22,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",352
+SK,15,2016_census_correspondence,Small Area Data Region 15 - Saskatchewan (corresponds to Census Division 15 from 2016 Census of Agriculture),,2012,2025,14,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",224
+SK,15,published_sadr_label,Small Area Data Region 15 - Saskatchewan,,1995,2016,22,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",352
+SK,16,2016_census_correspondence,Small Area Data Region 16 - Saskatchewan (corresponds to Census Divisions 16 and 18 from 2016 Census of Agriculture),,2012,2025,14,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",224
+SK,16,published_sadr_label,Small Area Data Region 16 - Saskatchewan,,1995,2016,22,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",352
+SK,17,2016_census_correspondence,Small Area Data Region 17 - Saskatchewan (corresponds to Census Division 17 from 2016 Census of Agriculture),,2012,2025,14,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",224
+SK,17,published_sadr_label,Small Area Data Region 17 - Saskatchewan,,1995,2016,22,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",352
+SK,18,published_sadr_label,Small Area Data Region 18 - Saskatchewan,,1995,2016,22,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",352
+SK,19,published_sadr_label,Small Area Data Region 19 - Saskatchewan,,1995,2016,22,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",352
+SK,2,2016_census_correspondence,Small Area Data Region 2 - Saskatchewan (corresponds to Census Division 2 from 2016 Census of Agriculture),,2012,2025,14,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",224
+SK,2,published_sadr_label,Small Area Data Region 2 - Saskatchewan,,1995,2016,22,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",352
+SK,20,published_sadr_label,Small Area Data Region 20 - Saskatchewan,,1995,2016,22,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",352
+SK,3,2016_census_correspondence,Small Area Data Region 3 - Saskatchewan (corresponds to Census Division 3 from 2016 Census of Agriculture),,2012,2025,14,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",224
+SK,3,published_sadr_label,Small Area Data Region 3 - Saskatchewan,,1995,2016,22,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",352
+SK,4,2016_census_correspondence,Small Area Data Region 4 - Saskatchewan (corresponds to Census Division 4 from 2016 Census of Agriculture),,2012,2025,14,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",224
+SK,4,published_sadr_label,Small Area Data Region 4 - Saskatchewan,,1995,2019,23,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",353
+SK,5,2016_census_correspondence,Small Area Data Region 5 - Saskatchewan (corresponds to Census Division 5 from 2016 Census of Agriculture),,2012,2025,14,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",224
+SK,5,published_sadr_label,Small Area Data Region 5 - Saskatchewan,,1995,2016,22,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",352
+SK,6,2016_census_correspondence,Small Area Data Region 6 - Saskatchewan (corresponds to Census Division 6 from 2016 Census of Agriculture),,2012,2025,14,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",224
+SK,6,published_sadr_label,Small Area Data Region 6 - Saskatchewan,,1995,2016,22,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",352
+SK,7,2016_census_correspondence,Small Area Data Region 7 - Saskatchewan (corresponds to Census Division 7 from 2016 Census of Agriculture),,2012,2025,14,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",224
+SK,7,published_sadr_label,Small Area Data Region 7 - Saskatchewan,,1995,2016,22,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",352
+SK,8,2016_census_correspondence,Small Area Data Region 8 - Saskatchewan (corresponds to Census Division 8 from 2016 Census of Agriculture),,2012,2025,14,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",224
+SK,8,published_sadr_label,Small Area Data Region 8 - Saskatchewan,,1995,2016,22,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",352
+SK,9,2016_census_correspondence,Small Area Data Region 9 - Saskatchewan (corresponds to Census Division 9 from 2016 Census of Agriculture),,2012,2025,14,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",224
+SK,9,published_sadr_label,Small Area Data Region 9 - Saskatchewan,,1995,2016,22,"Wheat, all | Wheat, durum | Wheat, spring | Wheat, winter remaining",352
