@@ -40,8 +40,16 @@ replicates).
 | `Model/project_cwrs_scores_across_canadian_agricultural_regions.mjs` | Projects CWRS model scores across Canadian agricultural regions. |
 | `Model/wheat_fdk_fitted_probability_models.json` | Fitted CWRS and CWAD probability-model parameters, including selected models and comparators. |
 
-The scripts are ES modules and require Node.js only; no external package installation is
-documented in this release.
+The scripts are ES modules that import only Node.js built-in modules (`node:fs/promises`,
+`node:path`, `node:url`, `node:zlib`, `node:crypto`), so no package installation is required.
+
+**The scripts are archived as-run and are not a turnkey pipeline.** They read from and write to
+a full local project tree that is not part of this release: `data/processed/`, `data/interim/`
+(daily NASA POWER series and NEX-GDDP-CMIP6 `.csv.gz` daily files) and `outputs/`. Re-running
+them requires recreating those inputs at the paths the scripts expect. The tables in
+`Model Processed Data/` are the published outputs of that pipeline and can be used without
+running any code. Two of the projection scripts are archived versions that use overlapping
+component windows at 2046; see the corresponding entries in `README_file_descriptions.txt`.
 
 ## Data sources
 
